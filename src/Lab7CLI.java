@@ -7,5 +7,7 @@ public class Lab7CLI
 		
 		
 		System.out.println(" This will be the end of the program");
+		
+		System.out.println("Tesing branching ");
 	}
 }
