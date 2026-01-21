@@ -6,7 +6,6 @@ public class Lab7CLI
 		System.out.println(" I LOVE YOU KHADIJA LUKMAN");
 		
 		
-		System.out.println("this will be the end of thge program");
+		System.out.println(" This will be the end of the program");
 	}
-
 }
